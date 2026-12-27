@@ -1228,8 +1228,8 @@ function vmClose(){VM.run++;$('vm').hidden=true;if($('wz').hidden)document.body.
 function vmUI(){const M=VMODES[VM.mode];
  $('vmb').innerHTML=`<div class="kicker">${esc(M.t)}</div>
  <ol class="vmsteps"><li>Scegli il video al rallentatore dalla galleria${VM.mode==='pogo'?'':': in un video solo vanno bene anche tutti i salti'}.</li><li>Indica a quanti fotogrammi al secondo l'hai girato.</li><li>L'app trova da sola stacco e atterraggio. Tu controlli i fotogrammi ingranditi e confermi.</li></ol>
- <p class="hint">Per farlo funzionare bene: telefono fermo, piedi interi nell'inquadratura, e prima di saltare resta fermo un secondo.</p>
- <div class="vmrow"><label class="btn alt vmfile">Scegli il video<input type="file" id="vmi" accept="video/*" hidden></label>
+ <p class="hint">Per farlo funzionare bene: telefono fermo, piedi interi nell'inquadratura, e prima di saltare resta fermo un secondo.</p><p class="hint"><b>Registra</b> apre la fotocamera del telefono. Su Android, se la fotocamera lo permette, scegli il rallentatore prima di girare. Su iPhone da qui non si può scegliere il rallentatore: gira con l'app Fotocamera in modalità <b>Ralenti</b> e poi usa "Scegli il video".</p>
+ <div class="vmrow"><label class="btn alt vmfile">Scegli il video<input type="file" id="vmi" accept="video/*" hidden></label><label class="btn alt vmfile">Registra<input type="file" id="vmi2" accept="video/*" capture="environment" hidden></label>
  <label class="wl">Girato a (di solito 240)<select id="vmc">${[60,120,240,480,960].map(x=>`<option value="${x}"${x===VM.cap?' selected':''}>${x} fps</option>`).join('')}</select></label></div>
  ${VM.mode==='slj'?`<p class="wl" style="margin-top:10px">Gamba del video</p><div class="wopt vmleg"><button type="button" data-leg="d" aria-pressed="${VM.leg==='d'}">Destra</button><button type="button" data-leg="s" aria-pressed="${VM.leg==='s'}">Sinistra</button></div>`:''}
  <div class="vmvid" id="vmw" hidden><video id="vmv" playsinline muted preload="auto"></video></div>
@@ -1317,7 +1317,8 @@ function vmJumpRes(){const J=VM.jumps;
  $('vmres').innerHTML=`<h3 class="vmh3">Ho trovato ${J.length} ${J.length===1?'salto':'salti'}</h3>${items}
  <p class="hint">Controlla almeno una volta: premi "Controlla" e guarda i fotogrammi ingranditi sui piedi. Se serve, sposta di un fotogramma.</p>
  ${good.length?`<button type="button" class="btn" id="vmall" style="width:100%">Usa ${good.length>3?'i primi 3':good.length===1?'questo salto':'questi '+good.length+' salti'}${VM.mode==='slj'?(VM.leg==='d'?' (destra)':' (sinistra)'):''}</button>`:''}
- <button type="button" class="wskip" id="vmman">Non torna? Segna a mano</button><div id="vmchk"></div>`}
+ <button type="button" class="wskip" id="vmman">Non torna? Segna a mano</button><div id="vmchk"></div>`;
+ if(!good.length&&VM.auto&&Math.round(1/VM.dt)<=60)$('vmmsg').textContent='Il video sembra girato a velocità normale, non al rallentatore: così i salti risultano troppo brevi. Rigiralo in rallentatore (Ralenti su iPhone) a 240 fotogrammi al secondo.'}
 function vmPogoRes(){const J=VM.jumps;let html='';if(J.length<4){$('vmres').innerHTML=`<p class="msg">Ho trovato solo ${J.length} rimbalzi: servono almeno 4. Filma tutti e 10 i rimbalzi.</p><button type="button" class="wskip" id="vmman">Segna a mano</button>`;return}
  const s=Math.max(1,Math.floor((J.length-3)/2)),R=[];for(let k=s;k<s+3&&k<J.length;k++){const pc=J[k].tk-J[k-1].ld,pv=J[k].ld-J[k].tk;R.push({k,pc,pv})}VM.pogo=R;
  html=R.map((r,n)=>{const ct=r.pc/VM.cap,fl=r.pv/VM.cap,rsi=(122.625*fl*fl/100)/ct,bad=ct<.08||ct>.45||fl<.08||fl>.6;r.bad=bad;return `<div class="vmj${bad?' bad':''}"><div><b>Rimbalzo ${n+1}</b><span>a terra ${Math.round(ct*1000)} ms · in aria ${Math.round(fl*1000)} ms · RSI ${f2(rsi)}</span></div><button type="button" class="btn alt" data-chk="${r.k}">Controlla</button></div>`}).join('');
@@ -1346,7 +1347,7 @@ function vmManualOut(){const mk=VM.marks,o=$('vmo');['a','b','c'].forEach(k=>{co
  if(mk.a==null||mk.b==null||mk.c==null){o.innerHTML='';return}const pc=mk.b-mk.a,pv=mk.c-mk.b;VM.pogo=[{pc,pv}];const ct=pc/VM.cap,fl=pv/VM.cap;const slot=[1,2,3].find(i=>!$('pv'+i).value.trim())||3;
  o.innerHTML=`<div class="wres">A terra <b>${Math.round(ct*1000)} ms</b> · in aria <b>${Math.round(fl*1000)} ms</b></div><button type="button" class="btn" id="vmuse1" data-slot="${slot}" style="width:100%">Usa come ${slot}° rimbalzo</button>`}
 $('vmx').addEventListener('click',vmClose);
-$('vm').addEventListener('change',e=>{if(e.target.id==='vmi'){const f=e.target.files&&e.target.files[0];if(!f)return;if(VM.url)URL.revokeObjectURL(VM.url);VM.url=URL.createObjectURL(f);VM.dt=0;vmLoad(false)}
+$('vm').addEventListener('change',e=>{if(e.target.id==='vmi'||e.target.id==='vmi2'){const f=e.target.files&&e.target.files[0];if(!f)return;if(VM.url)URL.revokeObjectURL(VM.url);VM.url=URL.createObjectURL(f);VM.dt=0;vmLoad(false)}
  if(e.target.id==='vmc'){VM.cap=+e.target.value;if(VM.url){if(!VM.auto)VM.dt=1/VM.cap;vmLoad(true)}}});
 $('vm').addEventListener('input',e=>{if(e.target.id==='vmr')vmSeekF(+e.target.value)});
 $('vm').addEventListener('click',async e=>{const t=e.target;const st=t.closest('[data-st]');if(st){vmSeekF(vmFrame()+ +st.dataset.st);return}
