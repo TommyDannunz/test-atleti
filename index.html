@@ -44,6 +44,11 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center;justify-conten
 .vmmarks .btn{display:grid;text-align:left;gap:2px;padding:10px 14px;min-height:60px}
 .vmmarks small{font:500 13px Barlow,sans-serif;color:#9aa6c4}.vmmarks i{font:600 13px Barlow,sans-serif;font-style:normal;color:#ffb36b}
 .vm .wres{margin-top:12px}
+.vmprog{margin-top:12px}.vmprog div{height:8px;background:#141e3d;border-radius:6px;overflow:hidden}.vmprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ff3d6e,#ff8a3d);transition:width .2s}.vmprog span{display:block;margin-top:6px;color:#9aa6c4;font-size:14px}
+.vmh3{font:700 20px "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;margin:16px 0 8px}
+.vmj{display:flex;justify-content:space-between;align-items:center;gap:10px;background:#111a33;border:1px solid #24305a;border-radius:14px;padding:10px 12px;margin:8px 0}.vmj.bad{border-color:#ff3d6e}.vmj b{display:block}.vmj span{color:#c3cce6;font-size:15px}.vmj .btn{min-height:44px;padding:8px 14px}
+.vmchk{margin-top:14px;border-top:1px solid #24305a;padding-top:6px}.vmpair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.vmpair figure{margin:0}.vmpair canvas{width:100%;border-radius:10px;background:#000;display:block}.vmpair figcaption{text-align:center;color:#9aa6c4;font-size:13px;margin-top:2px}
+.vmadj{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0 12px}.vmadj span{font-weight:700;font-variant-numeric:tabular-nums}.vmadj .btn{min-height:44px;padding:8px 12px}
 .instbox{margin:0 0 18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
@@ -330,7 +335,7 @@ table.std th{font-family:"Barlow Condensed","Arial Narrow",sans-serif;text-trans
 <li>Calf raise seduto alla macchina, oppure con il bilanciere appoggiato sulle ginocchia: ginocchio a 90°, fermo 1 secondo in alto, 6-10 ripetizioni con 1-2 in riserva. Usa sempre la stessa macchina.</li></ul>
 <h3>2. Salti: li misuri qui, dal video</h3>
 <ul><li><b>Filma in rallentatore</b> con la fotocamera del telefono, a 240 fotogrammi al secondo (120 se il tuo telefono non ci arriva), non in "super slow motion". Telefono fermo, a terra o su un rialzo basso, a 1-1,5 m, con i piedi ben inquadrati di lato.</li>
-<li>Poi premi <b>"Misura qui dal video"</b>: scegli il video dalla galleria, indica a quanti fotogrammi al secondo l'hai girato, vai avanti con i tasti ‹ e › e segna due fotogrammi: il <b>primo con i piedi in aria</b> e il <b>primo in cui un piede tocca di nuovo terra</b>. L'app calcola l'altezza e la scrive al posto tuo. In un video solo puoi misurare tutti e tre i salti.</li>
+<li>Prima di ogni salto resta fermo un secondo, con i piedi interi nell'inquadratura.</li><li>Poi premi <b>"Misura qui dal video"</b>, scegli il video dalla galleria e indica a quanti fotogrammi al secondo l'hai girato. L'app trova da sola stacco e atterraggio di ogni salto e calcola l'altezza. Tu premi "Controlla" e guardi i fotogrammi ingranditi sui piedi: se serve, sposti di un fotogramma. In un video solo puoi misurare tutti e tre i salti.</li>
 <li>Se preferisci <b>JumPo 2</b> (gratis) va bene uguale: è lo stesso metodo. Scrivi il valore <b>Jump Height</b> in centimetri, <b>non il Flight Time</b>, e controlla che gli fps nella schermata del risultato siano quelli del video.</li>
 <li><b>Salto a due gambe ("Countermovement Jump")</b>: mani sui fianchi, scendi veloce e salta più in alto che puoi. Atterra con le gambe tese e le punte verso il basso, come al momento dello stacco: se pieghi le ginocchia in aria, il salto risulta più alto di quello che è. 3 salti, con 30 secondi di pausa tra uno e l'altro.</li>
 <li><b>Salto su una gamba ("Single Leg Jump")</b>: lo stesso salto su una gamba sola, mani sui fianchi, gamba libera piegata e ferma. Atterra sulla stessa gamba, tesa: subito dopo puoi appoggiare l'altro piede. 3 salti per gamba, alternando destra e sinistra. Conta come cresce ogni gamba nel tempo; la differenza tra le gambe la guardo solo se supera il 15% in due test di fila.</li></ul>
@@ -364,10 +369,10 @@ table.std th{font-family:"Barlow Condensed","Arial Narrow",sans-serif;text-trans
 <h2>Come misuro i salti</h2>
 <p>I salti si misurano qui dentro, dal video al rallentatore che giri con il telefono. Non serve nessun'altra app, e per i test di forza basta scrivere kg e ripetizioni.</p>
 <h3>Come funziona</h3>
-<ul><li>L'altezza si ricava dal tempo in aria: si contano i fotogrammi tra il primo con i piedi staccati e il primo con un piede di nuovo a terra, e si dividono per i fotogrammi al secondo del video. È il metodo delle app di salto più usate, come My Jump e JumPo 2, che in uno studio con la pedana di forza ha dato un'altezza affidabile.</li>
+<ul><li>L'app trova da sola, fotogramma per fotogramma, quando il piede si stacca e quando tocca di nuovo terra; tu controlli i due passaggi ingranditi e confermi.</li><li>L'altezza si ricava dal tempo in aria: si contano i fotogrammi tra il primo con i piedi staccati e il primo con un piede di nuovo a terra, e si dividono per i fotogrammi al secondo del video. È il metodo delle app di salto più usate, come My Jump e JumPo 2, che in uno studio con la pedana di forza ha dato un'altezza affidabile.</li>
 <li>Per questo conta girare a 240 fotogrammi al secondo: ogni fotogramma vale circa 4 millesimi di secondo. A 60 fotogrammi l'errore diventa troppo grande.</li>
 <li>Se il video è già rallentato dal telefono (succede su iPhone quando lo condividi), va bene lo stesso: misura solo nella parte al rallentatore.</li>
-<li>Atterra a gambe tese, come allo stacco: se pieghi le ginocchia in aria il tempo di volo si allunga e il salto risulta più alto del vero.</li></ul>
+<li>Per farla funzionare bene: telefono fermo, piedi interi nell'inquadratura, fermo un secondo prima di saltare, ed evita una luce forte di lato che fa ombre lunghe sul pavimento.</li><li>Atterra a gambe tese, come allo stacco: se pieghi le ginocchia in aria il tempo di volo si allunga e il salto risulta più alto del vero.</li></ul>
 <h3>Se preferisci JumPo 2</h3>
 <ul><li>È gratis su iPhone e Android. Importa il video, scegli "Countermovement Jump" o "Single Leg Jump", segna stacco e atterraggio e controlla che gli fps siano giusti.</li>
 <li>Scrivi il valore <b>Jump Height</b> in cm di ogni salto, <b>non il Flight Time</b>.</li></ul>
@@ -1212,59 +1217,150 @@ $('f').addEventListener('input',upd);$('f').addEventListener('change',upd);
 let start='home';try{const s=localStorage.getItem(KEY+'-tab');if(s&&tabs.includes(s))start=s}catch(e){}
 nextBox();render();stdTable();show(start);
 
-/* ---------- misura dei salti dal video (fotogramma per fotogramma) ---------- */
-const VM={mode:'cmj',leg:'d',dt:0,cap:240,marks:{},t0:0,url:'',busy:false};
-const VMODES={cmj:{t:'Salto a due gambe',m:[['a','Stacco','il primo fotogramma con tutti e due i piedi staccati da terra'],['b','Atterraggio','il primo fotogramma in cui un piede tocca di nuovo terra']]},
- slj:{t:'Salto su una gamba',m:[['a','Stacco','il primo fotogramma con il piede staccato da terra'],['b','Atterraggio','il primo fotogramma in cui il piede tocca di nuovo terra']]},
- pogo:{t:'Pogo',m:[['a','Primo contatto','il primo fotogramma in cui i piedi toccano terra, a metà della serie'],['b','Stacco','il primo fotogramma con i piedi di nuovo in aria'],['c','Contatto successivo','il primo fotogramma in cui toccano di nuovo terra']]}};
+/* ---------- misura dei salti dal video: ricerca automatica di stacco e atterraggio, conferma dell'atleta ---------- */
+window.__vm=null;const VM={mode:'cmj',leg:'d',dt:0,cap:240,auto:false,url:'',jumps:[],sel:-1,roi:null,marks:{},run:0};
+const VMODES={cmj:{t:'Salto a due gambe'},slj:{t:'Salto su una gamba'},pogo:{t:'Pogo'}};
 (function(){const d=document.createElement('div');d.id='vm';d.className='vm';d.hidden=true;d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-labelledby','vmt');
  d.innerHTML=`<div class="vmh"><b id="vmt">Misura dal video</b><button type="button" class="x" id="vmx" aria-label="Chiudi">×</button></div><div class="vmb" id="vmb"></div>`;document.body.appendChild(d)})();
-function vmFrame(){return VM.dt?Math.floor((vmV().currentTime-VM.t0)/VM.dt+1e-6):0}
 const vmV=()=>$('vmv');
-function vmSeek(f){const v=vmV();if(!v||!VM.dt)return;f=Math.max(0,Math.min(Math.floor((v.duration-VM.t0)/VM.dt)-1,f));v.currentTime=VM.t0+f*VM.dt+VM.dt*.5;$('vmr').value=f;$('vmf').textContent=`Fotogramma ${f}`}
-function vmOpen(mode){VM.mode=mode;VM.marks={};$('vm').hidden=false;document.body.style.overflow='hidden';vmUI()}
-function vmClose(){$('vm').hidden=true;if($('wz').hidden)document.body.style.overflow='';const v=vmV();if(v){v.pause()}}
+function vmOpen(mode){VM.mode=mode;VM.jumps=[];VM.sel=-1;$('vm').hidden=false;document.body.style.overflow='hidden';vmUI()}
+function vmClose(){VM.run++;$('vm').hidden=true;if($('wz').hidden)document.body.style.overflow='';const v=vmV();if(v)v.pause()}
 function vmUI(){const M=VMODES[VM.mode];
  $('vmb').innerHTML=`<div class="kicker">${esc(M.t)}</div>
- <ol class="vmsteps"><li>Carica il video al rallentatore dalla galleria. In un video solo puoi misurare più salti.</li><li>Scegli a quanti fotogrammi al secondo l'hai girato.</li><li>Scorri con i tasti ‹ e › e segna i fotogrammi che ti chiedo.</li></ol>
+ <ol class="vmsteps"><li>Scegli il video al rallentatore dalla galleria${VM.mode==='pogo'?'':': in un video solo vanno bene anche tutti i salti'}.</li><li>Indica a quanti fotogrammi al secondo l'hai girato.</li><li>L'app trova da sola stacco e atterraggio. Tu controlli i fotogrammi ingranditi e confermi.</li></ol>
+ <p class="hint">Per farlo funzionare bene: telefono fermo, piedi interi nell'inquadratura, e prima di saltare resta fermo un secondo.</p>
  <div class="vmrow"><label class="btn alt vmfile">Scegli il video<input type="file" id="vmi" accept="video/*" hidden></label>
  <label class="wl">Girato a (di solito 240)<select id="vmc">${[60,120,240,480,960].map(x=>`<option value="${x}"${x===VM.cap?' selected':''}>${x} fps</option>`).join('')}</select></label></div>
- ${VM.mode==='slj'?`<div class="wopt vmleg"><button type="button" data-leg="d" aria-pressed="${VM.leg==='d'}">Destra</button><button type="button" data-leg="s" aria-pressed="${VM.leg==='s'}">Sinistra</button></div>`:''}
+ ${VM.mode==='slj'?`<p class="wl" style="margin-top:10px">Gamba del video</p><div class="wopt vmleg"><button type="button" data-leg="d" aria-pressed="${VM.leg==='d'}">Destra</button><button type="button" data-leg="s" aria-pressed="${VM.leg==='s'}">Sinistra</button></div>`:''}
  <div class="vmvid" id="vmw" hidden><video id="vmv" playsinline muted preload="auto"></video></div>
- <div id="vmctl" hidden><div class="vmnav"><button type="button" class="btn alt" data-st="-10">‹‹</button><button type="button" class="btn alt" data-st="-1">‹</button><span id="vmf">Fotogramma 0</span><button type="button" class="btn alt" data-st="1">›</button><button type="button" class="btn alt" data-st="10">››</button></div>
- <input type="range" id="vmr" min="0" max="0" value="0" step="1" aria-label="Scorri il video">
- <div class="vmmarks">${M.m.map(([k,l,h])=>`<button type="button" class="btn alt" data-mk="${k}"><b>Segna: ${esc(l)}</b><small>${esc(h)}</small><i id="vmm-${k}">non segnato</i></button>`).join('')}</div>
- <div id="vmo"></div></div><p class="msg" id="vmmsg"></p>`;
- if(VM.url)vmLoad(VM.url,true)}
-function vmDetect(v){return new Promise(res=>{if(!v.requestVideoFrameCallback){res(0);return}const ts=[];let done=false;const end=()=>{if(done)return;done=true;v.pause();const d=[];for(let i=1;i<ts.length;i++){const x=ts[i]-ts[i-1];if(x>1e-4)d.push(x)}d.sort((a,b)=>a-b);res(d.length>=4?d[Math.floor(d.length/2)]:0)};
+ <div id="vmprog" class="vmprog" hidden><div><i id="vmbar"></i></div><span id="vmpt">Analizzo il video…</span></div>
+ <div id="vmres"></div><p class="msg" id="vmmsg"></p>`;
+ if(VM.url)vmLoad(true)}
+/* fotogrammi al secondo del file */
+function vmDetectFps(v){return new Promise(res=>{if(!v.requestVideoFrameCallback){res(0);return}const ts=[];let done=false;const end=()=>{if(done)return;done=true;v.pause();const d=[];for(let i=1;i<ts.length;i++){const x=ts[i]-ts[i-1];if(x>1e-4)d.push(x)}d.sort((a,b)=>a-b);res(d.length>=4?d[Math.floor(d.length/2)]:0)};
  const cb=(n,m)=>{ts.push(m.mediaTime);if(ts.length>=14)end();else v.requestVideoFrameCallback(cb)};v.requestVideoFrameCallback(cb);try{v.playbackRate=.1}catch(e){}v.play().catch(()=>end());setTimeout(end,4000)})}
-async function vmLoad(url,keep){const v=vmV();$('vmw').hidden=false;$('vmmsg').textContent='Carico il video…';v.src=url;
- await new Promise(r=>{v.onloadedmetadata=r;v.onerror=r});if(!v.duration){$('vmmsg').textContent='Non riesco ad aprire questo video. Prova a esportarlo come "Più compatibile" o a girarlo di nuovo.';return}
- if(!keep||!VM.dt){const dt=await vmDetect(v);const STDF=[24,25,30,48,50,60,90,100,120,240,480,960];let fd=dt?1/dt:0;const sn=STDF.find(x=>Math.abs(fd-x)/x<.07);if(sn)fd=sn;VM.dt=fd&&fd>17?1/fd:1/VM.cap;VM.auto=!!(fd&&fd>17);v.currentTime=0}
- VM.t0=0;$('vmr').max=Math.max(0,Math.floor(v.duration/VM.dt)-1);$('vmctl').hidden=false;
- const ff=Math.round(1/VM.dt);$('vmmsg').textContent=!VM.auto?'Non riesco a leggere i fotogrammi del file: vado avanti di un fotogramma alla volta secondo i fotogrammi al secondo che hai scelto.':ff<VM.cap*.8?`Il video è già rallentato (${ff} fotogrammi al secondo nel file): va bene, ma misura solo nella parte al rallentatore, non nei tratti a velocità normale all'inizio e alla fine.`:`Video da ${ff} fotogrammi al secondo.`;vmSeek(0);vmMarks()}
-function vmMarks(){const M=VMODES[VM.mode];M.m.forEach(([k])=>{const e=$('vmm-'+k);if(e)e.textContent=VM.marks[k]!=null?`fotogramma ${VM.marks[k]}`:'non segnato'});
- const o=$('vmo'),mk=VM.marks;if(!o)return;
- /* come JumPo e My Jump: fotogrammi contati / fotogrammi al secondo di ripresa (ogni fotogramma del file è un fotogramma ripreso, anche se il video è rallentato) */
- if(VM.mode!=='pogo'){if(mk.a==null||mk.b==null){o.innerHTML='';return}
-  const n=mk.b-mk.a,real=n/VM.cap,h=122.625*real*real,bad=real<.15||real>.9;
-  const pre=VM.mode==='cmj'?'cmj':VM.leg==='d'?'hd':'hs',slot=[1,2,3].find(i=>!$(pre+i).value.trim())||3;
-  o.innerHTML=`<div class="wres${bad?' bad':''}">${n} fotogrammi in aria · tempo di volo <b>${Math.round(real*1000)} ms</b> · altezza <b>${it(h)} cm</b>${bad?'<br>Il tempo di volo non torna: controlla i due fotogrammi e i fotogrammi al secondo.':''}</div>${bad?'':`<button type="button" class="btn" id="vmuse" data-f="${pre+slot}" data-v="${h.toFixed(1)}" style="width:100%">Usa come ${slot}° salto${VM.mode==='slj'?(VM.leg==='d'?' destro':' sinistro'):''}</button>`}`;return}
- if(mk.a==null||mk.b==null||mk.c==null){o.innerHTML='';return}
- const pc=mk.b-mk.a,pv=mk.c-mk.b,ctr=pc/VM.cap,flr=pv/VM.cap,bad=ctr<.08||ctr>.45||flr<.08||flr>.6,slot=[1,2,3].find(i=>!$('pv'+i).value.trim())||3,rsi=(122.625*flr*flr/100)/ctr;
- o.innerHTML=`<div class="wres${bad?' bad':''}">A terra <b>${Math.round(ctr*1000)} ms</b> · in aria <b>${Math.round(flr*1000)} ms</b> · RSI <b>${f2(rsi)}</b>${bad?'<br>I tempi non tornano: controlla i tre fotogrammi e i fotogrammi al secondo.':''}</div>${bad?'':`<button type="button" class="btn" id="vmuse" data-pogo="${slot}" data-pv="${pv}" data-pc="${pc}" style="width:100%">Usa come ${slot}° rimbalzo</button>`}`}
+async function vmLoad(keep){const v=vmV(),run=++VM.run;$('vmw').hidden=false;$('vmres').innerHTML='';$('vmmsg').textContent='Carico il video…';v.src=VM.url;
+ await new Promise(r=>{v.onloadedmetadata=r;v.onerror=r});if(run!==VM.run)return;if(!v.duration||!v.videoWidth){$('vmmsg').textContent='Non riesco ad aprire questo video. Prova a girarlo di nuovo con la fotocamera del telefono.';return}
+ if(!keep||!VM.dt){const dt=await vmDetectFps(v);const STDF=[24,25,30,48,50,60,90,100,120,240,480,960];let fd=dt?1/dt:0;const sn=STDF.find(x=>Math.abs(fd-x)/x<.07);if(sn)fd=sn;VM.dt=fd&&fd>17?1/fd:1/VM.cap;VM.auto=!!(fd&&fd>17)}
+ if(run!==VM.run)return;const ff=Math.round(1/VM.dt);
+ $('vmmsg').textContent=VM.auto&&ff<VM.cap*.8?`Il video è già rallentato dal telefono (${ff} fotogrammi al secondo nel file): va bene, i salti devono stare nella parte al rallentatore.`:'';
+ vmAnalyze(run)}
+/* lettura di un fotogramma in scala di grigi, intero o ritagliato */
+const vmCv=document.createElement('canvas'),vmCx=vmCv.getContext('2d',{willReadFrequently:true});
+function vmSeekTo(i){const v=vmV();return new Promise(res=>{const t=i*VM.dt+VM.dt*.5;if(Math.abs(v.currentTime-t)<VM.dt*.1){res();return}let ok=false;const fin=()=>{if(ok)return;ok=true;v.removeEventListener('seeked',on);res()};const on=()=>{if(v.requestVideoFrameCallback){let r2=false;v.requestVideoFrameCallback(()=>{r2=true;fin()});setTimeout(()=>{if(!r2)fin()},120)}else fin()};v.addEventListener('seeked',on);v.currentTime=t;setTimeout(fin,1500)})}
+async function vmGray(i,crop,ow,oh){await vmSeekTo(i);const v=vmV();const c=crop||{x:0,y:0,w:v.videoWidth,h:v.videoHeight};vmCv.width=ow;vmCv.height=oh;vmCx.drawImage(v,c.x,c.y,c.w,c.h,0,0,ow,oh);const d=vmCx.getImageData(0,0,ow,oh).data,g=new Uint8Array(ow*oh);for(let k=0,j=0;k<g.length;k++,j+=4)g[k]=(d[j]*77+d[j+1]*150+d[j+2]*29)>>8;return g}
+function vmCoarse(cw,ch,onP,run){const v=vmV();return new Promise(async res=>{if(!v.requestVideoFrameCallback){res([]);return}const out=[],c=document.createElement('canvas');c.width=cw;c.height=ch;const x=c.getContext('2d',{willReadFrequently:true});let done=false;
+ const fin=()=>{if(done)return;done=true;v.pause();v.onended=null;res(out)};
+ await new Promise(r=>{v.onseeked=()=>{v.onseeked=null;r()};v.currentTime=0;setTimeout(r,800)});
+ const cb=(now,m)=>{if(done||run!==VM.run){fin();return}x.drawImage(v,0,0,cw,ch);const d=x.getImageData(0,0,cw,ch).data,g=new Uint8Array(cw*ch);for(let k=0,j=0;k<g.length;k++,j+=4)g[k]=(d[j]*77+d[j+1]*150+d[j+2]*29)>>8;const i=Math.round(m.mediaTime/VM.dt);if(!out.length||i>out[out.length-1].i)out.push({i,g});onP(m.mediaTime/v.duration);v.requestVideoFrameCallback(cb)};
+ v.onended=fin;try{v.playbackRate=1}catch(e){}v.requestVideoFrameCallback(cb);v.play().catch(()=>fin());setTimeout(fin,(v.duration+8)*1000)})}
+async function vmRGB(i,c,ow,oh){await vmSeekTo(i);const v=vmV();vmCv.width=ow;vmCv.height=oh;vmCx.drawImage(v,c.x,c.y,c.w,c.h,0,0,ow,oh);return new Uint8Array(vmCx.getImageData(0,0,ow,oh).data)}
+const vmMed=a=>{const s=a.slice().sort((x,y)=>x-y);return s[Math.floor(s.length/2)]};
+function vmMedImg(list){const n=list[0].length,o=new Uint8Array(n),t=new Array(list.length);for(let k=0;k<n;k++){for(let j=0;j<list.length;j++)t[j]=list[j][k];o[k]=vmMed(t)}return o}
+function vmOtsu(vals){const mx=Math.max(...vals),mn=Math.min(...vals);if(mx-mn<1e-6)return mx;const B=64,h=new Array(B).fill(0);vals.forEach(v=>h[Math.min(B-1,Math.floor((v-mn)/(mx-mn)*B))]++);let sum=0;h.forEach((c,i)=>sum+=i*c);let wB=0,sB=0,best=0,bi=0;const N=vals.length;for(let i=0;i<B;i++){wB+=h[i];if(!wB)continue;const wF=N-wB;if(!wF)break;sB+=i*h[i];const mB=sB/wB,mF=(sum-sB)/wF,b=wB*wF*(mB-mF)**2;if(b>best){best=b;bi=i}}return mn+(bi+.5)/B*(mx-mn)}
+function vmPlay(draw,run,onP){const v=vmV();return new Promise(async res=>{if(!v.requestVideoFrameCallback){res([]);return}const out=[];let done=false;
+ const fin=()=>{if(done)return;done=true;v.pause();v.onended=null;res(out)};
+ await new Promise(r=>{v.onseeked=()=>{v.onseeked=null;r()};v.currentTime=0;setTimeout(r,800)});
+ const cb=(now,m)=>{if(done||run!==VM.run){fin();return}const i=Math.round(m.mediaTime/VM.dt);if(!out.length||i>out[out.length-1].i)out.push({i,g:draw()});onP(m.mediaTime/v.duration);v.requestVideoFrameCallback(cb)};
+ v.onended=fin;try{v.playbackRate=1}catch(e){}v.requestVideoFrameCallback(cb);v.play().catch(()=>fin());setTimeout(fin,(v.duration+8)*1000)})}
+async function vmAnalyze(run){const v=vmV(),vw=v.videoWidth,vh=v.videoHeight,nF=Math.floor(v.duration/VM.dt);
+ if(nF>4000){$('vmmsg').textContent='Il video è troppo lungo: taglialo in modo che contenga solo i salti (al massimo 15 secondi).';vmManualUI();return}
+ const prog=$('vmprog'),bar=$('vmbar'),pt=$('vmpt');prog.hidden=false;const P=(x,t)=>{bar.style.width=Math.round(x*100)+'%';if(t)pt.textContent=t};
+ const fail=m=>{prog.hidden=true;$('vmmsg').textContent=m;vmManualUI()};
+ /* 1. dove si muove il corpo: video intero a bassa risoluzione */
+ const cw=128,ch=Math.max(32,Math.round(128*vh/vw));const c1=document.createElement('canvas');c1.width=cw;c1.height=ch;const x1=c1.getContext('2d',{willReadFrequently:true});
+ const gray=()=>{x1.drawImage(v,0,0,cw,ch);const d=x1.getImageData(0,0,cw,ch).data,g=new Uint8Array(cw*ch);for(let k=0,j=0;k<g.length;k++,j+=4)g[k]=(d[j]*77+d[j+1]*150+d[j+2]*29)>>8;return g};
+ let F=await vmPlay(gray,run,x=>P(x*.4,'Cerco i piedi nel video…'));if(run!==VM.run)return;
+ const seekMode=F.length<Math.min(nF,60)/3;if(seekMode){F=[];const st4=Math.max(1,Math.round(nF/300));for(let i=0;i<nF;i+=st4){if(run!==VM.run)return;F.push({i,g:await vmGray(i,null,cw,ch)});P(i/nF*.4)}}
+ const acc=new Uint16Array(cw*ch);for(let k=1;k<F.length;k++){const a=F[k].g,b=F[k-1].g;for(let p=0;p<a.length;p++)if(Math.abs(a[p]-b[p])>22)acc[p]++}
+ const thr=Math.max(2,Math.round(F.length*.01));let top=ch,bot=-1,lef=cw,rig=-1;const rows=new Array(ch).fill(0);
+ for(let y=0;y<ch;y++)for(let x=0;x<cw;x++)if(acc[y*cw+x]>=thr){rows[y]++;if(y<top)top=y;if(x<lef)lef=x;if(x>rig)rig=x}
+ for(let y=ch-1;y>=0;y--)if(rows[y]>=2){bot=y;break}
+ if(bot<0||bot-top<ch*.1)return fail('Non trovo il salto nel video: controlla che il telefono sia fermo e i piedi inquadrati, oppure segna i fotogrammi a mano.');
+ const bodyH=bot-top,bh=Math.max(2,Math.round(bodyH*.06));let fl=cw,fr=-1;for(let y=bot-bh*3;y<=bot;y++)for(let x=0;x<cw;x++)if(y>=0&&acc[y*cw+x]>=thr){if(x<fl)fl=x;if(x>fr)fr=x}
+ if(fr<fl){fl=lef;fr=rig}const fwid=fr-fl+1;
+ const sx=vw/cw,sy=vh/ch,padX=fwid*.6;const roi={x:Math.max(0,Math.round((fl-padX)*sx)),y:Math.max(0,Math.round((bot-bodyH*.14)*sy)),w:0,h:0};
+ roi.w=Math.min(vw-roi.x,Math.round((fwid+padX*2)*sx));roi.h=Math.min(vh-roi.y,Math.round(bodyH*.18*sy));const sc2=Math.min(1,420/roi.w),ow=Math.max(40,Math.round(roi.w*sc2)),oh=Math.max(16,Math.round(roi.h*sc2));
+ VM.roi={...roi,ow,oh};VM.gy=null;
+ /* 2. zona dei piedi a piena risoluzione */
+ const c2=document.createElement('canvas');c2.width=ow;c2.height=oh;const x2=c2.getContext('2d',{willReadFrequently:true});
+ const crop=()=>{x2.drawImage(v,roi.x,roi.y,roi.w,roi.h,0,0,ow,oh);return new Uint8Array(x2.getImageData(0,0,ow,oh).data)};
+ let Q=seekMode?[]:await vmPlay(crop,run,x=>P(.4+x*.4,'Guardo i piedi da vicino…'));if(run!==VM.run)return;
+ if(seekMode||Q.length<F.length/3){Q=[];for(const f of F){if(run!==VM.run)return;Q.push({i:f.i,g:await vmRGB(f.i,roi,ow,oh)});P(.4+.4*Q.length/F.length)}}
+ const cache=new Map();const G=async i=>{if(!cache.has(i))cache.set(i,await vmRGB(i,roi,ow,oh));return cache.get(i)};
+ const S2=vmMedImg(Q.slice(0,3).map(q=>q.g));
+ /* fotogrammi sicuramente in aria: i più diversi da quando sei fermo nella parte bassa della zona */
+ const y0=Math.floor(oh*.6),dS=Q.map(q=>{let s=0;for(let y=y0;y<oh;y++)for(let x=0;x<ow;x++){const j=(y*ow+x)*4;s+=Math.abs(q.g[j]-S2[j])+Math.abs(q.g[j+1]-S2[j+1])+Math.abs(q.g[j+2]-S2[j+2])}return s/((oh-y0)*ow)});
+ const th=vmOtsu(dS),hi=Q.filter((q,k)=>dS[k]>th).map((q,k)=>q);if(hi.length<3)return fail('Non trovo nessun salto nel video. Puoi segnare i fotogrammi a mano.');
+ const dsH=Q.map((q,k)=>[dS[k],q]).filter(z=>z[0]>th).sort((p,q)=>q[0]-p[0]),pick=dsH.slice(0,Math.max(3,Math.floor(dsH.length*.6)));const stp=Math.max(1,Math.floor(pick.length/15));
+ const E=vmMedImg(pick.filter((z,k)=>k%stp===0).slice(0,15).map(z=>z[1].g));
+ const minRun=Math.max(3,Math.round(oh*.15));
+ const cols=g=>{const W4=ow*4,bt=new Int16Array(ow).fill(-1);for(let x=0;x<ow;x++){let run2=0;for(let y=0;y<oh;y++){const j=y*W4+x*4;const dl=Math.abs(g[j]-E[j])+Math.abs(g[j+1]-E[j+1])+Math.abs(g[j+2]-E[j+2]);if(dl>60){run2++;if(run2>=minRun)bt[x]=y}else run2=0}}return bt};
+ const bS=cols(S2),nS=[...bS].filter(x=>x>=0).length;{const vb=[...bS].filter(x=>x>=0).sort((p,q)=>p-q);if(vb.length)VM.gy=roi.y+(vb[vb.length-1]+1)*roi.h/oh}const kc=Math.max(3,Math.round(nS*.15));if(nS<4)return fail('Non riesco a distinguere i piedi dal pavimento. Puoi segnare i fotogrammi a mano.');
+ /* contatto: in almeno qualche colonna il piede arriva in basso quanto da fermo (colonna per colonna, così l'ombra non sposta il riferimento) */
+ const cmem=new Map(),cOf=g=>{const bt=cols(g);let c=0;for(let x=0;x<ow;x++)if(bt[x]>=0&&bS[x]>=0&&bt[x]>=bS[x])c++;return c>=kc},contact=async i=>{if(cmem.has(i))return cmem.get(i);const bt=cols(await G(i));let c=0;for(let x=0;x<ow;x++)if(bt[x]>=0&&bS[x]>=0&&bt[x]>=bS[x])c++;const r=c>=kc;cmem.set(i,r);if(window.__dbg)(window.__dbgC=window.__dbgC||{})[i]=c;return r};
+ const cf=Q.map(q=>cOf(q.g));/* i campioni della riproduzione servono solo a trovare i salti: il fotogramma esatto si cerca andando al fotogramma */
+ const minF=Math.round(.06*VM.cap),maxF=Math.round(.95*VM.cap),seg=[];
+ for(let k=1;k<Q.length;k++){if(cf[k-1]&&!cf[k]){let e=k;while(e+1<Q.length&&!cf[e+1])e++;if(e+1<Q.length){const len=Q[e+1].i-Q[k].i;if(len>=minF*.7&&len<=maxF*1.2)seg.push({c0:Q[k-1].i,a:Q[k].i,b:Q[e].i,c1:Q[e+1].i})}k=e}}
+ if(!seg.length)return fail('Non trovo nessun salto nel video. Puoi segnare i fotogrammi a mano.');
+ const jumps=[];
+ for(let n=0;n<seg.length;n++){if(run!==VM.run)return;P(.8+.2*n/seg.length,'Trovo il fotogramma esatto…');const sg=seg[n];let tk=sg.a,ld=sg.c1;
+  const m0=Math.round((sg.a+sg.b)/2);let lc=null;for(let i=Math.max(0,sg.c0-5);i<=Math.min(m0,sg.a+5);i++){if(await contact(i))lc=i;else if(lc!=null&&!(await contact(i+1))){tk=i;break}}
+  for(let i=Math.max(tk+minF,sg.b-5);i<=sg.c1+6;i++){if((await contact(i))&&(await contact(i+1))){ld=i;break}}
+  const nn=ld-tk;if(nn>=minF&&nn<=maxF)jumps.push({tk,ld,ok:true})}
+ if(window.__dbg)window.__dbgOut=seg;
+ prog.hidden=true;VM.jumps=jumps;window.__vm=VM;if(!jumps.length)return fail('Non trovo nessun salto nel video. Puoi segnare i fotogrammi a mano.');if(VM.mode==='pogo')vmPogoRes();else vmJumpRes()}
+const vmH=n=>{const t=n/VM.cap;return 122.625*t*t};
+function vmJumpRes(){const J=VM.jumps;
+ const items=J.map((j,k)=>{const n=j.ld-j.tk,ms=Math.round(n/VM.cap*1000),h=vmH(n),bad=n/VM.cap<.15||n/VM.cap>.9;j.bad=bad;return `<div class="vmj${bad?' bad':''}"><div><b>Salto ${k+1}</b><span>${bad?'tempo di volo fuori scala, controlla':`${it(h)} cm · ${ms} ms in aria`}</span></div><button type="button" class="btn alt" data-chk="${k}">Controlla</button></div>`}).join('');
+ const pre=VM.mode==='cmj'?'cmj':VM.leg==='d'?'hd':'hs',good=J.filter(j=>!j.bad);
+ $('vmres').innerHTML=`<h3 class="vmh3">Ho trovato ${J.length} ${J.length===1?'salto':'salti'}</h3>${items}
+ <p class="hint">Controlla almeno una volta: premi "Controlla" e guarda i fotogrammi ingranditi sui piedi. Se serve, sposta di un fotogramma.</p>
+ ${good.length?`<button type="button" class="btn" id="vmall" style="width:100%">Usa ${good.length>3?'i primi 3':good.length===1?'questo salto':'questi '+good.length+' salti'}${VM.mode==='slj'?(VM.leg==='d'?' (destra)':' (sinistra)'):''}</button>`:''}
+ <button type="button" class="wskip" id="vmman">Non torna? Segna a mano</button><div id="vmchk"></div>`}
+function vmPogoRes(){const J=VM.jumps;let html='';if(J.length<4){$('vmres').innerHTML=`<p class="msg">Ho trovato solo ${J.length} rimbalzi: servono almeno 4. Filma tutti e 10 i rimbalzi.</p><button type="button" class="wskip" id="vmman">Segna a mano</button>`;return}
+ const s=Math.max(1,Math.floor((J.length-3)/2)),R=[];for(let k=s;k<s+3&&k<J.length;k++){const pc=J[k].tk-J[k-1].ld,pv=J[k].ld-J[k].tk;R.push({k,pc,pv})}VM.pogo=R;
+ html=R.map((r,n)=>{const ct=r.pc/VM.cap,fl=r.pv/VM.cap,rsi=(122.625*fl*fl/100)/ct,bad=ct<.08||ct>.45||fl<.08||fl>.6;r.bad=bad;return `<div class="vmj${bad?' bad':''}"><div><b>Rimbalzo ${n+1}</b><span>a terra ${Math.round(ct*1000)} ms · in aria ${Math.round(fl*1000)} ms · RSI ${f2(rsi)}</span></div><button type="button" class="btn alt" data-chk="${r.k}">Controlla</button></div>`}).join('');
+ $('vmres').innerHTML=`<h3 class="vmh3">Ho preso 3 rimbalzi a metà della serie</h3>${html}<button type="button" class="btn" id="vmall" style="width:100%">Usa questi rimbalzi</button><button type="button" class="wskip" id="vmman">Non torna? Segna a mano</button><div id="vmchk"></div>`}
+/* controllo: due fotogrammi ingranditi per ogni passaggio */
+async function vmDraw(cv,i){await vmSeekTo(i);const v=vmV(),r=VM.roi,x=cv.getContext('2d');const sc=Math.min(2.2,360/r.w);const w=Math.round(r.w*sc),h=Math.round(r.h*sc*1.6+r.h*.6);const yy=Math.max(0,r.y-r.h*.6),hh=Math.min(v.videoHeight-yy,r.h*1.6);cv.width=Math.round(r.w*sc);cv.height=Math.round(hh*sc);x.drawImage(v,r.x,yy,r.w,hh,0,0,cv.width,cv.height);if(VM.gy!=null){const ly=(VM.gy-yy)*cv.height/hh;x.strokeStyle='#22c55e';x.lineWidth=2;x.setLineDash([6,5]);x.beginPath();x.moveTo(0,ly);x.lineTo(cv.width,ly);x.stroke()}}
+async function vmCheck(k){VM.sel=k;const j=VM.jumps[k];const el=$('vmchk');
+ el.innerHTML=`<div class="vmchk"><h3 class="vmh3">${VM.mode==='pogo'?'Rimbalzo':'Salto'} ${VM.mode==='pogo'?'':k+1}: controlla</h3>
+ <p class="hint">La linea verde è il pavimento sotto il piede quando sei fermo.</p><p class="wl">Stacco: a sinistra l'ultimo fotogramma con il piede a terra, a destra il primo in aria</p><div class="vmpair"><figure><canvas id="vc1"></canvas><figcaption>a terra</figcaption></figure><figure><canvas id="vc2"></canvas><figcaption>in aria</figcaption></figure></div>
+ <div class="vmadj"><button type="button" class="btn alt" data-adj="tk:-1">‹ prima</button><span id="vmtk">fotogramma ${j.tk}</span><button type="button" class="btn alt" data-adj="tk:1">dopo ›</button></div>
+ <p class="wl">Atterraggio: a sinistra l'ultimo in aria, a destra il primo con il piede a terra</p><div class="vmpair"><figure><canvas id="vc3"></canvas><figcaption>in aria</figcaption></figure><figure><canvas id="vc4"></canvas><figcaption>a terra</figcaption></figure></div>
+ <div class="vmadj"><button type="button" class="btn alt" data-adj="ld:-1">‹ prima</button><span id="vmld">fotogramma ${j.ld}</span><button type="button" class="btn alt" data-adj="ld:1">dopo ›</button></div>
+ <button type="button" class="btn" id="vmok" style="width:100%">Confermato</button></div>`;
+ await vmDraw($('vc1'),j.tk-1);await vmDraw($('vc2'),j.tk);await vmDraw($('vc3'),j.ld-1);await vmDraw($('vc4'),j.ld);el.scrollIntoView({behavior:'smooth',block:'start'})}
 function vmPut(f,v){setF(f,v);const w=document.querySelector(`#wzc [data-f="${f}"]`);if(w){w.value=v;w.dispatchEvent(new Event('input',{bubbles:true}))}}
+function vmUseAll(){if(VM.mode==='pogo'){vmPut('fps',String(VM.cap));const ok=VM.pogo.filter(r=>!r.bad);[1,2,3].forEach(i=>{vmPut('pv'+i,'');vmPut('pc'+i,'')});ok.forEach((r,n)=>{vmPut('pv'+(n+1),String(r.pv));vmPut('pc'+(n+1),String(r.pc))});$('vmmsg').textContent=`Fatto: ${ok.length} rimbalzi inseriti.`;return}
+ const pre=VM.mode==='cmj'?'cmj':VM.leg==='d'?'hd':'hs';const good=VM.jumps.filter(j=>!j.bad).slice(0,3);[1,2,3].forEach(i=>vmPut(pre+i,''));good.forEach((j,n)=>vmPut(pre+(n+1),vmH(j.ld-j.tk).toFixed(1).replace('.',',')));
+ $('vmmsg').textContent=`Fatto: ${good.length} ${good.length===1?'salto inserito':'salti inseriti'}${VM.mode==='slj'?(VM.leg==='d'?' per la destra. Ora carica il video della sinistra.':' per la sinistra.'):'.'}`;if(VM.mode==='slj'&&VM.leg==='d'){VM.leg='s';document.querySelectorAll('[data-leg]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.leg==='s'))}}
+/* segna a mano, come riserva */
+function vmManualUI(){const v=vmV();if(!v||!v.duration)return;VM.marks={};const pogo=VM.mode==='pogo',M=pogo?[['a','Primo contatto'],['b','Stacco'],['c','Contatto successivo']]:[['a','Stacco: primo fotogramma in aria'],['b','Atterraggio: primo fotogramma a terra']];
+ $('vmres').innerHTML=`<h3 class="vmh3">Segna a mano</h3><div class="vmnav"><button type="button" class="btn alt" data-st="-10">‹‹</button><button type="button" class="btn alt" data-st="-1">‹</button><span id="vmf">Fotogramma 0</span><button type="button" class="btn alt" data-st="1">›</button><button type="button" class="btn alt" data-st="10">››</button></div><input type="range" id="vmr" min="0" max="${Math.max(0,Math.floor(v.duration/VM.dt)-1)}" value="0" step="1" aria-label="Scorri il video"><div class="vmmarks">${M.map(([k,l])=>`<button type="button" class="btn alt" data-mk="${k}"><b>Segna: ${esc(l)}</b><i id="vmm-${k}">non segnato</i></button>`).join('')}</div><div id="vmo"></div>`;vmSeekF(0)}
+function vmFrame(){return VM.dt?Math.floor(vmV().currentTime/VM.dt+1e-6):0}
+function vmSeekF(f){const v=vmV();f=Math.max(0,Math.min(Math.floor(v.duration/VM.dt)-1,f));v.currentTime=f*VM.dt+VM.dt*.5;const r=$('vmr');if(r)r.value=f;const s=$('vmf');if(s)s.textContent=`Fotogramma ${f}`}
+function vmManualOut(){const mk=VM.marks,o=$('vmo');['a','b','c'].forEach(k=>{const e=$('vmm-'+k);if(e)e.textContent=mk[k]!=null?`fotogramma ${mk[k]}`:'non segnato'});
+ if(VM.mode!=='pogo'){if(mk.a==null||mk.b==null){o.innerHTML='';return}VM.jumps=[{tk:mk.a,ld:mk.b}];o.innerHTML='';vmJumpRes();return}
+ if(mk.a==null||mk.b==null||mk.c==null){o.innerHTML='';return}const pc=mk.b-mk.a,pv=mk.c-mk.b;VM.pogo=[{pc,pv}];const ct=pc/VM.cap,fl=pv/VM.cap;const slot=[1,2,3].find(i=>!$('pv'+i).value.trim())||3;
+ o.innerHTML=`<div class="wres">A terra <b>${Math.round(ct*1000)} ms</b> · in aria <b>${Math.round(fl*1000)} ms</b></div><button type="button" class="btn" id="vmuse1" data-slot="${slot}" style="width:100%">Usa come ${slot}° rimbalzo</button>`}
 $('vmx').addEventListener('click',vmClose);
-$('vm').addEventListener('change',e=>{if(e.target.id==='vmi'){const f=e.target.files&&e.target.files[0];if(!f)return;if(VM.url)URL.revokeObjectURL(VM.url);VM.url=URL.createObjectURL(f);VM.dt=0;VM.marks={};vmLoad(VM.url,false)}
- if(e.target.id==='vmc'){VM.cap=+e.target.value;if(!VM.auto&&VM.url){VM.dt=1/VM.cap;const v=vmV();if(v&&v.duration)$('vmr').max=Math.max(0,Math.floor(v.duration/VM.dt)-1)}vmMarks()}});
-$('vm').addEventListener('input',e=>{if(e.target.id==='vmr')vmSeek(+e.target.value)});
-$('vm').addEventListener('click',e=>{const t=e.target;const st=t.closest('[data-st]');if(st){vmSeek(vmFrame()+ +st.dataset.st);return}
- const mk=t.closest('[data-mk]');if(mk){VM.marks[mk.dataset.mk]=vmFrame();vmMarks();return}
- const lg=t.closest('[data-leg]');if(lg){VM.leg=lg.dataset.leg;document.querySelectorAll('[data-leg]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.leg===VM.leg));vmMarks();return}
- if(t.id==='vmuse'){if(t.dataset.pogo){const i=t.dataset.pogo;vmPut('fps',String(VM.cap));vmPut('pv'+i,t.dataset.pv);vmPut('pc'+i,t.dataset.pc)}else vmPut(t.dataset.f,t.dataset.v.replace('.',','));
-  VM.marks={};vmMarks();$('vmmsg').textContent='Fatto. Puoi segnare il salto successivo nello stesso video, o caricarne un altro.';return}});
+$('vm').addEventListener('change',e=>{if(e.target.id==='vmi'){const f=e.target.files&&e.target.files[0];if(!f)return;if(VM.url)URL.revokeObjectURL(VM.url);VM.url=URL.createObjectURL(f);VM.dt=0;vmLoad(false)}
+ if(e.target.id==='vmc'){VM.cap=+e.target.value;if(VM.url){if(!VM.auto)VM.dt=1/VM.cap;vmLoad(true)}}});
+$('vm').addEventListener('input',e=>{if(e.target.id==='vmr')vmSeekF(+e.target.value)});
+$('vm').addEventListener('click',async e=>{const t=e.target;const st=t.closest('[data-st]');if(st){vmSeekF(vmFrame()+ +st.dataset.st);return}
+ const mk=t.closest('[data-mk]');if(mk){VM.marks[mk.dataset.mk]=vmFrame();vmManualOut();return}
+ if(t.id==='vmuse1'){const i=t.dataset.slot,r=VM.pogo[0];vmPut('fps',String(VM.cap));vmPut('pv'+i,String(r.pv));vmPut('pc'+i,String(r.pc));VM.marks={};vmManualOut();$('vmmsg').textContent='Fatto. Segna il rimbalzo successivo.';return}
+ const lg=t.closest('[data-leg]');if(lg){VM.leg=lg.dataset.leg;document.querySelectorAll('[data-leg]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.leg===VM.leg));if(VM.jumps.length&&VM.mode==='slj')vmJumpRes();return}
+ const ck=t.closest('[data-chk]');if(ck){vmCheck(+ck.dataset.chk);return}
+ const ad=t.closest('[data-adj]');if(ad){const[k,dv]=ad.dataset.adj.split(':'),j=VM.jumps[VM.sel];j[k]+= +dv;$('vmtk').textContent=`fotogramma ${j.tk}`;$('vmld').textContent=`fotogramma ${j.ld}`;if(k==='tk'){await vmDraw($('vc1'),j.tk-1);await vmDraw($('vc2'),j.tk)}else{await vmDraw($('vc3'),j.ld-1);await vmDraw($('vc4'),j.ld)}return}
+ if(t.id==='vmok'){$('vmchk').innerHTML='';if(VM.mode==='pogo')vmPogoRes();else vmJumpRes();return}
+ if(t.id==='vmall'){vmUseAll();return}
+ if(t.id==='vmman'){vmManualUI();return}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-vm]');if(b)vmOpen(b.dataset.vm)});
-document.addEventListener('keydown',e=>{if($('vm').hidden)return;if(e.key==='Escape'){vmClose();e.stopPropagation()}if(e.key==='ArrowRight'&&e.target.tagName!=='INPUT')vmSeek(vmFrame()+1);if(e.key==='ArrowLeft'&&e.target.tagName!=='INPUT')vmSeek(vmFrame()-1)},true);
+document.addEventListener('keydown',e=>{if($('vm').hidden)return;if(e.key==='Escape'){vmClose();e.stopPropagation()}},true);
+
 /* installazione e cache */
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 let instEv=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEv=e;const b=$('inst');if(b)b.hidden=false});
