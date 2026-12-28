@@ -734,7 +734,7 @@ function celebrate(t,mBefore){
   else{const ap=animalOf(Rp.score),d=idx(Rn.score)-idx(Rp.score);
    if(an>ap){kick='Sei salito di categoria';party=true}else if(an<ap)kick='Questa volta un passo indietro';else kick=items.length?'Stai crescendo':'Categoria confermata';
    txt=`Indice di forza <b>${idx(Rn.score)}</b>/100 (${d>=0?'+':''}${d} punti).`+(an<ap?' Capita: stanchezza, gare, sonno. Guardo io cosa cambiare.':items.length?'':' La forza non sale in linea retta: tieni duro fino al prossimo test.')}}
- else{big='Salvato';txt='Per la categoria servono almeno 3 test di forza su 4.'}
+ else{big='Salvato';txt='Per la categoria servono almeno 3 test di forza su 5.'}
  if(items.length)party=true;
  openModal(`<div class="kicker" id="ovt">${esc(kick)}</div><div class="animal${big.length>8?' long':''}">${esc(big)}</div><p>${txt}</p>${items.length?`<ul>${items.map(x=>`<li>${x}</li>`).join('')}</ul>`:''}
   <div class="btns">${Rn.score!=null?'<button type="button" class="btn" id="share">Crea la card da condividere</button>':''}<button type="button" class="btn${Rn.score!=null?' alt':''}" data-send-t="${i}">Manda il riepilogo a Tommaso</button><button type="button" class="btn alt" data-copy-t="${i}">Copia il riepilogo</button><button type="button" class="btn alt" data-go="home">Vedi La mia forza</button></div><p class="msg" id="omsg"></p>`,party)}
@@ -830,7 +830,7 @@ function issues(p,raw){const w=[],g=k=>num(raw[k]),lab={tb:'Trap bar',sq:'Squat'
   if(kg!=null&&raw[s.id+'_x']==='3')w.push(`${L}: con 3 o più ripetizioni in riserva la serie non vale come test. Rifalla più pesante, così da chiuderla con 1-2 in riserva.`)});
  const cv=[1,2,3].map(i=>g('cmj'+i)).filter(x=>x!=null);
  if(cv.some(x=>x<8||x>85))w.push(cv.some(x=>x>85)?'Salto a due gambe: un valore è troppo alto. Hai scritto il Flight Time? Serve il Jump Height in cm.':'Salto a due gambe: un valore è troppo basso. Scrivi i centimetri (es. 32,5), non metri o pollici.');
- else if(cv.length>1){const m=cv.reduce((a,b)=>a+b,0)/cv.length;if(cv.some(x=>Math.abs(x-m)/m>.15))w.push('Salto a due gambe: un salto è molto diverso dagli altri. Ricontrolla in JumPo 2 stacco, atterraggio e fps di quel video.')}
+ else if(cv.length>1){const m=cv.reduce((a,b)=>a+b,0)/cv.length;if(cv.some(x=>Math.abs(x-m)/m>.15))w.push('Salto a due gambe: un salto è molto diverso dagli altri. Ricontrolla stacco, atterraggio e fps di quel video con "Controlla".')}
  const dv=[1,2,3].map(i=>g('hd'+i)).filter(x=>x!=null),sv=[1,2,3].map(i=>g('hs'+i)).filter(x=>x!=null);
  if(!dv.length!==!sv.length)w.push('Salto su una gamba: servono sia destra sia sinistra.');
  if([...dv,...sv].some(x=>x<3||x>60))w.push('Salto su una gamba: un valore è fuori scala. Serve il Jump Height in cm, non il Flight Time.');
@@ -865,7 +865,7 @@ function render(){
  if(R.hop){const df=R.hop.diff,ok=df<15;
   out.push(card('Differenza tra le gambe',ok?'Nella norma':'Da ricontrollare',ok?'l3':'n',[`Salto su una gamba: destra ${it(R.hop.d)} cm · sinistra ${it(R.hop.s)} cm · differenza <b>${Math.round(df)}%</b>`,ok?'Sotto il 15%: nella norma. Con l\'app le differenze più piccole stanno nel margine di errore.':'Sopra il 15%. La misura con l\'app ha un margine di errore, quindi un test solo non basta: se si ripete al prossimo test, nel programma do più lavoro alla gamba debole.'],100-df*4))}
  $('javg').innerHTML=[R.cmj&&R.cmj.all?`Media a due gambe: <b>${it(R.cmj.v)} cm</b>`:'',R.hop?`media destra <b>${it(R.hop.d)} cm</b>, sinistra <b>${it(R.hop.s)} cm</b>`:''].filter(Boolean).join(' · ');
- $('mini').innerHTML=R.score!=null?`<div class="mini"><span>Con questi risultati sei</span><b>${esc(ANIMALS[animalOf(R.score)].n)}</b><span>indice di forza <strong>${idx(R.score)}</strong>/100</span></div>`:(R.keys&&R.keys.length?`<div class="mini"><span>Per la categoria servono almeno 3 test di forza su 4: esercizio principale, Bulgarian, calf raise in piedi e seduto. Ne mancano <strong>${3-R.keys.length}</strong>.</span></div>`:'');
+ $('mini').innerHTML=R.score!=null?`<div class="mini"><span>Con questi risultati sei</span><b>${esc(ANIMALS[animalOf(R.score)].n)}</b><span>indice di forza <strong>${idx(R.score)}</strong>/100</span></div>`:(R.keys&&R.keys.length?`<div class="mini"><span>Per la categoria servono almeno 3 test di forza su 5: squat, Bulgarian, leg curl, calf raise in piedi e seduto. Ne mancano <strong>${3-R.keys.length}</strong>.</span></div>`:'');
  $('out').innerHTML=warn+(out.join('')||'<p class="hint">Nessun test inserito.</p>');
  const same=mem.tests.some(t=>ymdOf(t.date)===dY);
  $('lead').textContent=out.length?(prev?`Confronto con il test del ${dfmt(prev.date)}.`:'Primo test: salvalo per iniziare lo storico.')+(same?' Hai già un test in questa data: salvando lo aggiorni.':''):'Compila almeno un test.';
@@ -1223,8 +1223,8 @@ const VMODES={cmj:{t:'Salto a due gambe'},slj:{t:'Salto su una gamba'},pogo:{t:'
 (function(){const d=document.createElement('div');d.id='vm';d.className='vm';d.hidden=true;d.setAttribute('role','dialog');d.setAttribute('aria-modal','true');d.setAttribute('aria-labelledby','vmt');
  d.innerHTML=`<div class="vmh"><b id="vmt">Misura dal video</b><button type="button" class="x" id="vmx" aria-label="Chiudi">×</button></div><div class="vmb" id="vmb"></div>`;document.body.appendChild(d)})();
 const vmV=()=>$('vmv');
-function vmOpen(mode){VM.mode=mode;VM.jumps=[];VM.sel=-1;$('vm').hidden=false;document.body.style.overflow='hidden';vmUI()}
-function vmClose(){VM.run++;$('vm').hidden=true;if($('wz').hidden)document.body.style.overflow='';const v=vmV();if(v)v.pause()}
+function vmOpen(mode){VM.mode=mode;VM.jumps=[];VM.sel=-1;VM.opener=document.activeElement;$('vm').hidden=false;document.body.style.overflow='hidden';vmUI();setTimeout(()=>$('vmx').focus(),50)}
+function vmClose(){VM.run++;$('vm').hidden=true;if($('wz').hidden)document.body.style.overflow='';const v=vmV();if(v)v.pause();try{VM.opener&&VM.opener.focus()}catch(e){}}
 function vmUI(){const M=VMODES[VM.mode];
  $('vmb').innerHTML=`<div class="kicker">${esc(M.t)}</div>
  <ol class="vmsteps"><li>Scegli il video al rallentatore dalla galleria${VM.mode==='pogo'?'':': un video solo con tutti e tre i salti, l\'app li divide e inserisce le tre altezze'}.</li><li>Indica a quanti fotogrammi al secondo l'hai girato.</li><li>L'app trova da sola stacco e atterraggio. Tu controlli i fotogrammi ingranditi e confermi.</li></ol>
